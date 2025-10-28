@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mente Vacuna</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="main-menu" class="screen active">
+        <div class="menu-content">
+            <h1>Mente Vacuna</h1>
+            <button id="start-button">Comenzar</button>
+        </div>
+    </div>
+
+    <div id="game-screen" class="screen">
+        <div id="round-counter"></div>
+        <div id="card-container">
+            <div id="card">
+                <div class="card-face card-back">
+                    <h2>Mente Vacuna</h2>
+                </div>
+                <div class="card-face card-front">
+                    <p id="question-1"></p>
+                    <p id="question-2"></p>
+                </div>
+            </div>
+        </div>
+        <div id="controls">
+            <button id="end-game-button" class="subtle">Finalizar Juego</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+    <audio id="start-sound" src="sounds/cow.wav" preload="auto"></audio>
+    <audio id="end-sound" src="sounds/goat.wav" preload="auto"></audio>
+    <audio id="flip-sound" src="sounds/flip.wav" preload="auto"></audio>
+</body>
+</html>
